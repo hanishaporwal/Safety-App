@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <!-- TITLE -->
+    <TextView
+        android:id="@+id/emergencyContactsTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Emergency Contacts"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        android:gravity="center"
+        android:background="@color/card_bg"
+        android:padding="18dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- INFO CARD -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/infoCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="@color/card_bg"
+        app:layout_constraintTop_toBottomOf="@id/emergencyContactsTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Contact Priority Order:\n• Priority 1: Called first (usually emergency services)\n• Priority 2+: Called in sequence if panic button pressed 5+ times\n• All contacts receive SMS after 3 panic button presses"
+                android:textColor="#DDDDDD"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- CONTACT LIST -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/contactsRecyclerView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/infoCard"
+        app:layout_constraintBottom_toTopOf="@id/addContactBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- ADD CONTACT -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/addContactBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="+ Add Emergency Contact"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/card_bg"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/contactsRecyclerView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- SAVE CONTACTS -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/saveContactsBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Save Emergency Contacts"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/colorPrimary"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/addContactBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

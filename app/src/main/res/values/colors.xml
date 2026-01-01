@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- BRAND / ACTION COLORS -->
+    <color name="colorPrimary">#D32F2F</color>      <!-- Emergency red -->
+    <color name="colorPrimaryDark">#B71C1C</color>
+    <color name="colorAccent">#FF4081</color>       <!-- Pink accent -->
+
+    <!-- BACKGROUND SYSTEM -->
+    <color name="bg">#FFFFFF</color>                <!-- Screen background -->
+    <color name="card_bg">#F5F5F5</color>            <!-- Cards / surfaces -->
+
+    <!-- TEXT SYSTEM -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#555555</color>
+
+    <!-- OPTIONAL / ACCENT -->
+    <color name="pink_bg">#FFC1E3</color>
+
+</resources>
